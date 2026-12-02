@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808"><title>CPM FAHAD STORE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">CF</span><span>CPM <b>FAHAD</b> STORE<small>PREMIUM GARAGE</small></span></a>
+  <nav><a href="#shop">SHOP</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav>
+  <button class="cart-btn" id="cartOpen">CART <span id="cartCount">0</span></button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow">THE PREMIUM CPM MARKETPLACE</p><h1>UPGRADE YOUR<br><em>GARAGE.</em></h1>
+  <p class="hero-sub">Discover premium cars, accounts and exclusive garage items.</p><a class="gold-btn" href="#shop">EXPLORE STORE <span>↗</span></a></div>
+  <div class="hero-art"><div class="orbit"></div><div class="hero-car">CF</div><div class="hero-caption">CPM FAHAD STORE <span>EST. 2026</span></div></div>
+</section>
+<section class="ticker"><span>PREMIUM COLLECTION</span> ✦ <span>QUALITY YOU CAN TRUST</span> ✦ <span>CPM COMMUNITY</span> ✦ <span>PREMIUM COLLECTION</span></section>
+<section class="shop section" id="shop">
+  <div class="section-head"><div><p class="eyebrow">HANDPICKED FOR YOU</p><h2>THE <em>COLLECTION</em></h2></div><div class="filters"><input id="search" placeholder="Search products..."><select id="category"><option value="">All categories</option><option>Cars</option><option>Accounts</option><option>Other</option></select></div></div>
+  <div id="products" class="product-grid"><div class="empty">Loading collection...</div></div>
+</section>
+<section class="about section" id="about"><p class="eyebrow">WHY CPM FAHAD STORE</p><h2>BUILT FOR THE<br><em>CPM COMMUNITY.</em></h2><p>Explore the collection and contact us to place your order. Every listing is managed directly through our store dashboard.</p></section>
+<section class="contact section" id="contact"><div><p class="eyebrow">NEED HELP?</p><h2>LET'S TALK.</h2><p>Questions about a listing? Contact the store team.</p></div><a class="gold-btn" id="contactLink" href="#">CONTACT STORE ↗</a></section>
+</main>
+<footer><span>© 2026 CPM FAHAD STORE</span><span>BLACK & GOLD • PREMIUM GARAGE</span><a href="admin.html">ADMIN</a></footer>
+<div class="drawer-backdrop" id="backdrop"></div><aside class="drawer" id="drawer"><div class="drawer-head"><h3>YOUR CART</h3><button id="cartClose" class="x-btn">×</button></div><div id="cartItems"></div><div class="cart-total"><span>TOTAL</span><b id="cartTotal">Rs 0</b></div><input id="buyerName" placeholder="Your name"><input id="buyerContact" placeholder="WhatsApp number"><button class="gold-btn full" id="checkout">PLACE ORDER</button><p class="tiny">Your order details will be sent to the store.</p></aside>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="store.js"></script>
+</body></html>
